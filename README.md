@@ -19,8 +19,6 @@ de gobierno de datos que va a aprobar o rechazar su publicación.
   ataque exploratorio, plan de remediación).
 - `report/informe.pdf` — informe ejecutivo en PDF, ajustado a la rúbrica
   (cuerpo principal de 5 a 8 páginas, más anexos).
-- `report/informe.md` — fuente del informe en Markdown (renderizado con
-  Pandoc, dependencia externa al entorno Python, + WeasyPrint).
 - `data/generar_dataset.py` — generador del dataset demo reproducible.
 - `outputs/saber11_publicable.csv` — dataset remediado (ejemplo de salida
   final tras aplicar las acciones P0+P1).
@@ -30,7 +28,7 @@ de gobierno de datos que va a aprobar o rechazar su publicación.
 
 ```bash
 # 1. Clonar
-git clone <url>
+git clone https://github.com/darcilas1/trabajo_final_gobernanza_datos.git
 cd auditoria_saber11
 
 # 2. Crear entorno
@@ -92,9 +90,7 @@ auditoria_saber11/
 ├── notebooks/
 │   └── auditoria_saber11.ipynb   # cuaderno principal (las 6 secciones)
 ├── report/
-│   ├── informe.md                # informe en markdown
-│   ├── informe.pdf               # informe renderizado
-│   └── style.css                 # estilo del PDF
+│   └── informe.pdf               # informe renderizado
 ├── outputs/
 │   ├── fig_completitud.png
 │   ├── fig_kanon.png
@@ -102,19 +98,6 @@ auditoria_saber11/
 │   └── saber11_publicable.csv    # ejemplo de salida remediada
 ├── requirements.txt
 └── README.md
-```
-
-## Cómo regenerar el informe PDF
-
-`pandoc` no viene en `requirements.txt` porque no es una librería de
-Python sino un binario externo. Hay que instalarlo por separado.
-
-```bash
-cd report
-pandoc informe.md -o informe.html --standalone --css=style.css \
-    --toc --toc-depth=2 --highlight-style=tango
-python -c "from weasyprint import HTML, CSS; \
-    HTML('informe.html').write_pdf('informe.pdf', stylesheets=[CSS('style.css')])"
 ```
 
 ## Marcos aplicados

@@ -1,0 +1,16 @@
+# Núcleo análisis
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.7
+seaborn>=0.13
+
+# Cuaderno
+jupyter>=1.0
+notebook>=7.0
+nbconvert>=7.0
+
+# Renderizado del informe (opcional)
+# Nota: además se necesita `pandoc` instalado como binario externo.
+weasyprint>=60.0
+
+# Para `USAR_DATOS_REALES=True`: ya viene con pandas (read_csv soporta URLs)

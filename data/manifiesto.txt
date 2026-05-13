@@ -1,0 +1,5 @@
+Dataset generado el: 2026-05-10T16:06:48.476027
+Semilla: 42
+Filas: 50100
+Columnas: 35
+Hash SHA256 (primeras filas): 90de935d7df873c6

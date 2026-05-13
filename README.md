@@ -17,8 +17,7 @@ de gobierno de datos que va a aprobar o rechazar su publicación.
 - `notebooks/auditoria_saber11.ipynb` — cuaderno reproducible con las 6
   secciones requeridas (ficha, calidad, sensibilidad/PII, k-anonymity,
   ataque exploratorio, plan de remediación).
-- `report/informe.pdf` — informe ejecutivo en PDF, ajustado a la rúbrica
-  (cuerpo principal de 5 a 8 páginas, más anexos).
+- `report/informe.pdf` — informe ejecutivo en PDF, ajustado a la rúbrica.
 - `data/generar_dataset.py` — generador del dataset demo reproducible.
 - `outputs/saber11_publicable.csv` — dataset remediado (ejemplo de salida
   final tras aplicar las acciones P0+P1).
